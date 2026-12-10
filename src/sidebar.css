@@ -101,3 +101,26 @@ div.sidebar_c48ade.theme-dark.images-dark {
     background-color: #191A1D !important;
 }
 */
+
+/* Voice Panel: stack status on top, Krisp/Disconnect underneath */
+.container_9U6LUN {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 4px;
+}
+
+.connection_9U6LUN {
+    flex: 0 0 auto !important;
+    min-width: 0 !important;
+    width: 100%;
+}
+
+.voiceButtonsContainer_9U6LUN {
+    flex: 0 0 auto !important;
+    justify-content: flex-start;
+}
+
+/* make sure nothing clips it */
+.wrapper_9U6LUN {
+    overflow: visible !important;
+}
